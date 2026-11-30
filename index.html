@@ -3,129 +3,200 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corey Goltz — Watch the pattern, not the clock.</title>
-<meta name="description" content="Corey Goltz — Army Ranger veteran, multi-site operator, and business analyst in Jupiter, FL. Writing about the numbers that hide the real problem, at work and at home.">
+<title>Corey Goltz — Find the number that's lying.</title>
+<meta name="description" content="Corey Goltz — Army Ranger veteran, multi-site operator, and Senior Executive Analyst at American Management Services. Jupiter, FL.">
 <meta property="og:title" content="Corey Goltz">
-<meta property="og:description" content="Ranger. Operator. Analyst. Dad. Finding the number that's lying to you — at work and at home.">
+<meta property="og:description" content="Ranger. Operator. Analyst. Dad. Finding the number that's lying — at work and at home.">
+<meta property="og:image" content="https://highgoltage.com/img/bjj.jpg">
 <meta property="og:url" content="https://highgoltage.com">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23141414'/><text x='50' y='66' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ff6a2b'>CG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-  :root{--bg:#141414;--panel:#1d1d1d;--ink:#f3f1ec;--mute:#a8a49c;--accent:#ff6a2b;--green:#2fbf71;--line:#2c2c2c}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;line-height:1.6;font-size:18px}
-  a{color:inherit}
-  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
-  nav{position:sticky;top:0;background:rgba(20,20,20,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
-  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-  nav .brand{font-weight:800;letter-spacing:.5px;text-decoration:none}
-  nav .brand span{color:var(--accent)}
-  nav ul{display:flex;gap:22px;list-style:none;font-size:15px}
-  nav ul a{text-decoration:none;color:var(--mute)} nav ul a:hover{color:var(--ink)}
-  .eyebrow{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
-  header.hero{padding:110px 0 90px}
-  .hero h1{font-size:clamp(40px,7vw,76px);line-height:1.02;font-weight:800;letter-spacing:-1.5px}
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero p.lead{margin-top:26px;max-width:640px;color:var(--mute);font-size:20px}
-  .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-  .tags span{border:1px solid var(--accent);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px}
-  .cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
-  .btn.primary{background:var(--accent);color:#141414}
-  .btn.ghost{border:1px solid var(--line);color:var(--ink)}
-  section{padding:80px 0;border-top:1px solid var(--line)}
-  section h2{font-size:clamp(30px,4.5vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.8px;margin-bottom:22px}
-  section h2 em{font-style:normal;color:var(--accent)}
-  .prose p{max-width:700px;color:#d9d5cd;margin-bottom:18px}
-  .timeline{display:grid;gap:14px;margin-top:34px}
-  .step{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
-  .step .when{color:var(--accent);font-weight:700;font-size:15px}
-  .step h3{font-size:19px;margin-bottom:4px}
-  .step p{color:var(--mute);font-size:16px}
-  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:34px}
-  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
-  .stat b{display:block;font-size:42px;font-weight:800;letter-spacing:-1px}
-  .stat span{color:var(--mute);font-size:15px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:30px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px}
-  .card .k{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green)}
-  .card h3{font-size:21px;line-height:1.25}
-  .card p{color:var(--mute);font-size:16px;flex:1}
-  .card a{color:var(--accent);font-weight:700;text-decoration:none;font-size:15px}
-  .principles{list-style:none;margin-top:26px;display:grid;gap:12px}
-  .principles li{padding-left:22px;position:relative;color:#d9d5cd}
-  .principles li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:9px;border-radius:50%;background:var(--green)}
-  footer{padding:60px 0 70px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
-  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
-  footer a{color:var(--ink)}
-  @media(max-width:640px){nav ul{display:none}.step{grid-template-columns:1fr;gap:6px}header.hero{padding:70px 0 60px}body{font-size:17px}}
+:root{--bg:#f3f0ea;--card:#fbfaf7;--ink:#1b1a17;--mute:#6f6a61;--line:#e2ddd3;--rust:#b5523b;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--sans:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;
+ background-image:radial-gradient(rgba(27,26,23,.06) 1px,transparent 1px);background-size:22px 22px}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mute)}
+.mono b{color:var(--rust);font-weight:500}
+em{font-style:italic;color:var(--rust)}
+nav{position:sticky;top:0;z-index:5;background:rgba(243,240,234,.9);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:var(--serif);font-size:26px;text-decoration:none;letter-spacing:-.3px;display:flex;align-items:center;gap:12px}
+.logo img{height:44px;width:auto}
+.logo small{font-family:var(--mono);font-size:12px;color:var(--mute);margin-left:4px}
+nav ul{display:flex;gap:30px;list-style:none;font-family:var(--mono);font-size:13px}
+nav ul a{text-decoration:none;color:#3c3934} nav ul a:hover{color:var(--rust)}
+.pill{background:var(--ink);color:var(--bg);font-family:var(--mono);font-size:13px;padding:11px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.pill.ghost{background:transparent;color:var(--ink);border:1px solid #cfc9bd}
+.hero{padding:40px 0 40px;display:grid;grid-template-columns:1fr;gap:44px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,7.4vw,96px);line-height:.98;letter-spacing:-1.5px;margin:20px 0 26px}
+.lead{font-size:19px;color:#3c3934;max-width:560px}
+.ctas{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:54px;padding-top:26px;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:52px;line-height:1}
+.stat b i{color:var(--rust)}
+.stat span{display:block;margin-top:8px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px -24px rgba(27,26,23,.25);overflow:hidden}
+.panel .top{display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
+.panel .top .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--rust);margin-right:8px;vertical-align:middle}
+.steps{display:flex;justify-content:space-between;padding:22px 20px 6px;position:relative}
+.steps:before{content:"";position:absolute;left:34px;right:34px;top:29px;height:1px;background:var(--line)}
+.steps div{position:relative;text-align:center;flex:1}
+.steps i{display:block;width:11px;height:11px;border-radius:50%;margin:0 auto 10px;background:var(--ink);position:relative}
+.steps i.on{background:var(--rust);box-shadow:0 0 0 4px rgba(181,82,59,.18)}
+.steps i.off{background:var(--card);border:1px solid #bdb6a8}
+.steps span{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.steps .cur span{color:var(--rust)}
+.log{padding:18px 20px 22px;font-family:var(--mono);font-size:12.5px;line-height:2;color:#3c3934;border-bottom:1px solid var(--line)}
+.log span{color:#a39d91;margin-right:12px}
+.panel .foot{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 20px}
+.panel .foot b{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1}
+.profile{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(27,26,23,.25);display:grid;grid-template-columns:260px 1fr;align-items:center}
+.profile img{display:block;width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.pbody{padding:28px 36px}
+.pname{font-family:var(--serif);font-size:clamp(40px,5vw,60px);line-height:1}
+@media(max-width:640px){.profile{grid-template-columns:1fr}.profile img{aspect-ratio:1/1}}
+section{padding:90px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5vw,62px);line-height:1.02;letter-spacing:-1px;margin:14px 0 22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.prose p{color:#3c3934;margin-bottom:16px;max-width:560px}
+.loves{display:grid;gap:14px;margin-top:8px}
+.love{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.love h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1;margin-bottom:6px}
+.love p{color:var(--mute);font-size:15.5px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.int{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.int h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1;margin:10px 0 8px}
+.int p{color:var(--mute);font-size:15px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+figure{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 30%}
+figcaption{padding:12px 16px}
+.tl{margin-top:30px;border-left:1px solid #cfc9bd;padding-left:28px;display:grid;gap:26px}
+.tl div{position:relative}
+.tl div:before{content:"";position:absolute;left:-33px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.tl div.now:before{background:var(--rust);box-shadow:0 0 0 4px rgba(181,82,59,.18)}
+.tl h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15}
+.tl p{color:var(--mute);font-size:15.5px;max-width:640px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.08}
+.card p{color:var(--mute);font-size:15.5px;flex:1}
+.card a{font-family:var(--mono);font-size:13px;color:var(--rust);text-decoration:none}
+.proj{margin-top:26px;font-family:var(--mono);font-size:13px;color:#3c3934}
+.proj a{color:var(--rust);text-decoration:none}
+footer{padding:70px 0 80px;border-top:1px solid var(--line)}
+footer h2{margin-top:0}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+@media(max-width:900px){.hero,.two{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.photos,.cards{grid-template-columns:1fr}nav ul{display:none}}
+@media(max-width:560px){.stats{grid-template-columns:1fr}.grid4{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top">HIGH<span>GOLTAGE</span></a>
-  <ul><li><a href="#story">Story</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
+  <a class="logo" href="#top"><img src="img/hg-logo.png" alt="High Goltage logo">Corey Goltz <small>.highgoltage</small></a>
+  <ul><li><a href="#now">now</a></li><li><a href="#into">into</a></li><li><a href="#story">story</a></li><li><a href="#writing">writing</a></li></ul>
+  <a class="pill" href="https://www.linkedin.com/in/coreygoltz" target="_blank" rel="noopener">connect on linkedin →</a>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <div class="eyebrow">Corey Goltz · Jupiter, Florida</div>
-  <h1>Watch the <em>pattern</em>,<br>not just the clock.</h1>
-  <p class="lead">I spend my weeks inside other people's businesses finding the number that's lying to them. Revenue looks fine, margin doesn't. Hours look fine, output doesn't. Turns out the same thing happens at home.</p>
-  <div class="tags"><span>Dad &amp; husband</span><span>3/75 Ranger veteran</span><span>Multi-site operator</span><span>MBA</span><span>BJJ</span></div>
-  <div class="cta">
-    <a class="btn primary" href="https://www.linkedin.com/in/coreygoltz" target="_blank" rel="noopener">Follow on LinkedIn</a>
-    <a class="btn ghost" href="#writing">Read the latest</a>
+<div class="wrap" id="top">
+<header class="hero">
+  <div class="profile">
+    <img src="img/headshot.jpg" alt="Corey Goltz, professional headshot">
+    <div class="pbody">
+      <div class="pname">Corey Goltz, MBA</div>
+      <div class="mono" style="margin-top:4px">Senior Executive Analyst · American Management Services</div>
+      <div class="mono" style="margin-top:2px">Jupiter, Florida</div>
+      <a class="pill" style="display:inline-block;margin-top:16px" href="mailto:corey@highgoltage.com">✉ corey@highgoltage.com</a>
+    </div>
   </div>
-</div></header>
+  <div>
+    <div class="mono"><b>00</b> — Ranger · Operator · Analyst · Dad</div>
+    <h1>Find the number that's <em>lying</em>.</h1>
+    <p class="lead">Every business has one number that looks fine and isn't. I spend my weeks inside owner-run companies finding it, putting a dollar figure on it, and showing what fixing it is worth. Turns out the same thing happens at home.</p>
+    <div class="ctas">
+      <a class="pill" href="#writing">read what I'm writing →</a>
+      <a class="pill ghost" href="#story">see how I got here</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2→<i>18</i></b><span class="mono">locations opened &amp; run</span></div>
+      <div class="stat"><b>$1.8<i>M</i></b><span class="mono">recurring revenue built from zero</span></div>
+      <div class="stat"><b>4<i>y</i></b><span class="mono">75th Ranger Regiment</span></div>
+    </div>
+  </div>
 
-<section id="story"><div class="wrap">
-  <div class="eyebrow">The short version</div>
-  <h2>Ranger. Operator. Founder. <em>Analyst.</em></h2>
-  <div class="prose">
-    <p>I learned planning the hard way — ten years in the 75th Ranger Regiment, where a bad assumption costs more than money. Everything since has been the same lesson in different clothes: find out what's actually happening, put a number on it, and fix the thing that moves the number.</p>
+</header>
+</div>
+
+<section id="now"><div class="wrap two">
+  <div>
+    <div class="mono"><b>01</b> — Where I work now</div>
+    <h2>Senior Executive Analyst at <em>American Management Services</em>.</h2>
+    <div class="prose">
+      <p>AMS has spent decades helping owner-operated companies grow profit. My job is the front end: I travel to a business, spend about nine days with the owner and their team, and find out what's really holding them back.</p>
+      <p>Manufacturing one week, a roofer or a funeral home the next. Different industry, same question every time: <em>where should this business be — and what's holding it back from getting there?</em></p>
+    </div>
   </div>
-  <div class="timeline">
-    <div class="step"><div class="when">1993–2003</div><div><h3>U.S. Army · 3rd Battalion, 75th Ranger Regiment</h3><p>Team Leader, Sergeant. Precision planning and execution under pressure.</p></div></div>
-    <div class="step"><div class="when">2004–2012</div><div><h3>Regional Growth &amp; Operations · 24 Hour Fitness</h3><p>Grew a region from 2 to 18 locations across Florida and New York, and turned a $1.1M operating loss into a $375K profit.</p></div></div>
-    <div class="step"><div class="when">2013–2016</div><div><h3>Financial Advisor · Merrill Lynch</h3><p>Built a $253M book; Fast Start Award at 116% of first-year goals.</p></div></div>
-    <div class="step"><div class="when">2016–2025</div><div><h3>Business development &amp; founder · CleanMark, then High Goltage</h3><p>Started and scaled a multi-state services company to $1.84M in recurring contracts, including federal work for the VA and USDA.</p></div></div>
-    <div class="step"><div class="when">2026–now</div><div><h3>Senior Executive Analyst · American Management Services</h3><p>On-site business analysis for owner-run companies — diagnosing what's holding them back and building the case for fixing it.</p></div></div>
+  <div class="loves">
+    <div class="mono">What I love about it</div>
+    <div class="love"><h3>Finding the real problem.</h3><p>Revenue looks fine, margin doesn't. Hours look fine, output doesn't. Digging until the real issue shows up — and then proving it with the math.</p></div>
+    <div class="love"><h3>Sitting with owners.</h3><p>People who built something from nothing. Hearing their story, what keeps them up at night, and what they want the business to become.</p></div>
+    <div class="love"><h3>Seeing the turnaround.</h3><p>When an owner decides to fix it and the plan actually starts working. That's the part that never gets old.</p></div>
   </div>
 </div></section>
 
-<section id="numbers"><div class="wrap">
-  <div class="eyebrow">Receipts</div>
-  <h2>A few numbers I'm <em>proud</em> of.</h2>
-  <div class="stats">
-    <div class="stat"><b>2 → 18</b><span>locations opened and run across two states</span></div>
-    <div class="stat"><b>−$1.1M → +$375K</b><span>operating turnaround</span></div>
-    <div class="stat"><b>$1.84M</b><span>recurring revenue built from zero</span></div>
-    <div class="stat"><b>10 yrs</b><span>75th Ranger Regiment</span></div>
+<section id="into"><div class="wrap">
+  <div class="mono"><b>02</b> — What I'm into right now</div>
+  <h2>Off the clock, <em>mostly</em>.</h2>
+  <div class="grid4">
+    <div class="int"><div class="mono">building</div><h3>AI &amp; automation</h3><p>Teaching AI to do the busywork — my writing, outreach and even the kids' screen-time report run on systems I built.</p></div>
+    <div class="int"><div class="mono">training</div><h3>Jiu-jitsu</h3><p>Gracie Barra Jupiter. Competing keeps me honest — the mat doesn't care about your résumé.</p></div>
+    <div class="int"><div class="mono">outside</div><h3>Family &amp; water</h3><p>Kayaking the river, beach sunsets, anything outdoors with my wife and kids.</p></div>
+    <div class="int"><div class="mono">giving back</div><h3>Veterans</h3><p>3rd Ranger Battalion. Memorial events and showing up for the guys I served with.</p></div>
+  </div>
+  <div class="photos">
+    <figure><img src="img/bjj.jpg" alt="Corey getting his hand raised after a jiu-jitsu match"><figcaption class="mono">hand raised · Compnet, Gracie Barra Jupiter</figcaption></figure>
+    <figure><img src="img/veterans.jpg" alt="Corey with a fellow veteran at a memorial foundation event"><figcaption class="mono">memorial foundation event</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="story"><div class="wrap">
+  <div class="mono"><b>03</b> — How I got here</div>
+  <h2>Same lesson, <em>different clothes</em>.</h2>
+  <div class="tl">
+    <div><div class="mono">U.S. Army</div><h3>4 years · 3rd Battalion, 75th Ranger Regiment</h3><p>Team Leader, Sergeant. Learned that a bad assumption costs more than money.</p></div>
+    <div><div class="mono">2004–2012</div><h3>Regional Growth &amp; Operations · 24 Hour Fitness</h3><p>Grew a region from 2 to 18 locations across Florida and New York; turned a $1.1M operating loss into a $375K profit.</p></div>
+    <div><div class="mono">2013–2016</div><h3>Financial Advisor · Merrill Lynch</h3><p>Built a $253M book; Fast Start Award at 116% of first-year goals.</p></div>
+    <div><div class="mono">2018–2025</div><h3>Founder · High Goltage</h3><p>Started and scaled a multi-state services company to $1.84M in recurring contracts, including federal work for the VA and USDA.</p></div>
+    <div><div class="mono">ongoing</div><h3>Founder · Cadily</h3><p>A consumer-products brand sold on <a href="https://www.amazon.com/s?k=Cadily" target="_blank" rel="noopener" style="color:var(--rust)">Amazon</a>.</p></div>
+    <div class="now"><div class="mono" style="color:var(--rust)">2026 — now</div><h3>Senior Executive Analyst · American Management Services</h3><p>On-site business analysis for owner-run companies across the country.</p></div>
   </div>
 </div></section>
 
 <section id="writing"><div class="wrap">
-  <div class="eyebrow">Writing</div>
+  <div class="mono"><b>04</b> — Writing</div>
   <h2>The number that's <em>hiding</em> the real problem.</h2>
-  <div class="prose"><p>I write a few times a week on LinkedIn — short teardowns of one number inside a small business, and the occasional lesson from running a house with two kids.</p></div>
   <div class="cards">
-    <div class="card"><div class="k">Home</div><h3>Business management may be easier than home management.</h3><p>I was managing my kids' phones by one number: hours. A 2025 study of ~4,000 kids says that's the wrong number. The pattern is the signal.</p><a href="https://www.linkedin.com/in/coreygoltz/recent-activity/all/" target="_blank" rel="noopener">Read on LinkedIn →</a></div>
-    <div class="card"><div class="k">Work</div><h3>Teardowns: one number, the math, the fix.</h3><p>A recurring series breaking down a single cost, hour or dollar inside a small company — and what it adds up to over a year.</p><a href="https://www.linkedin.com/in/coreygoltz/recent-activity/all/" target="_blank" rel="noopener">See the series →</a></div>
+    <div class="card"><div class="mono">home</div><h3>Business management may be easier than home management.</h3><p>I was managing my kids' phones by one number: hours. A 2025 study of ~4,000 kids says that's the wrong number. Watch the pattern, not the clock.</p><a href="https://www.linkedin.com/in/coreygoltz/recent-activity/all/" target="_blank" rel="noopener">read on linkedin →</a></div>
+    <div class="card"><div class="mono">work</div><h3>Teardowns: one number, the math, the fix.</h3><p>A recurring series breaking down a single cost, hour or dollar inside a small company — and what it adds up to over a year.</p><a href="https://www.linkedin.com/in/coreygoltz/recent-activity/all/" target="_blank" rel="noopener">see the series →</a></div>
   </div>
-  <ul class="principles">
-    <li>Watch the pattern, not just the clock.</li>
-    <li>A lagging indicator tells you what happened. A leading one tells you what's coming.</li>
-    <li>Never run anything — a business or a house — on one vanity metric.</li>
-  </ul>
+  <div class="proj">Also: founder of <a href="https://www.amazon.com/s?k=Cadily" target="_blank" rel="noopener">Cadily</a> — a consumer-products brand sold on Amazon.</div>
 </div></section>
 
-<footer id="contact"><div class="wrap">
-  <div class="row">
-    <div><strong style="color:var(--ink)">Corey Goltz</strong><br>Jupiter, Florida</div>
-    <div><a href="https://www.linkedin.com/in/coreygoltz" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/highgoltage/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://x.com/HighGoltage" target="_blank" rel="noopener">X</a></div>
+<footer><div class="wrap">
+  <div class="mono"><b>05</b> — Say hello</div>
+  <h2>Let's <em>talk</em>.</h2>
+  <div class="links">
+    <a class="pill" href="https://www.linkedin.com/in/coreygoltz" target="_blank" rel="noopener">linkedin →</a>
+    <a class="pill ghost" href="https://www.instagram.com/highgoltage/" target="_blank" rel="noopener">instagram</a>
+    <a class="pill ghost" href="https://x.com/HighGoltage" target="_blank" rel="noopener">x</a>
   </div>
-  <p style="margin-top:22px;font-size:13px">© 2026 Corey Goltz. Views are my own.</p>
+  <p class="mono" style="margin-top:40px">© 2026 Corey Goltz · Jupiter, Florida · views are my own</p>
 </div></footer>
 
 </body>
